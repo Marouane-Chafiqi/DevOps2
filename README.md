@@ -1,7 +1,5 @@
 # Lab 2 Git : Workflow Git Collaboratif — De la branche au Pull Request
 
-Dépôt : `https://github.com/lahsainiyassine/lab2-git`
-
 Simulation complète d'un workflow collaboratif à deux développeurs : branches `feature/salutation` et `feature/compteur`, `git fetch origin`, résolution de conflit dans `app.js`, exécution Node.js et fusion de Pull Requests sur `main`.
 
 ## Commandes principales
