@@ -15,14 +15,8 @@ git log --oneline --graph --all
 
 ## Captures d'écran d'exécution
 
-### 1. Synchronisation `git fetch origin` et branches distantes
-![Synchronisation `git fetch origin` et branches distantes](screenshots/01-branches-et-git-fetch.png)
+<img width="983" height="399" alt="04-historique-graph-final" src="https://github.com/user-attachments/assets/b048eab0-47eb-4e75-95a0-ddd2ca3df6a9" />
+<img width="983" height="399" alt="03-resolution-et-execution-node" src="https://github.com/user-attachments/assets/8330bba2-b1ed-46c3-819b-70f5cc47b3dd" />
+<img width="983" height="399" alt="02-conflit-merge-appjs" src="https://github.com/user-attachments/assets/de23b1e8-f259-4eef-a0fa-b0e97fce0f08" />
+<img width="983" height="399" alt="01-branches-et-git-fetch" src="https://github.com/user-attachments/assets/e9a2e9a7-c120-4e2d-a45b-8025c1d30605" />
 
-### 2. Conflit détecté lors du merge `main` → `feature/salutation`
-![Conflit détecté lors du merge `main` → `feature/salutation`](screenshots/02-conflit-merge-appjs.png)
-
-### 3. Résolution dans `app.js` et exécution `node app.js`
-![Résolution dans `app.js` et exécution `node app.js`](screenshots/03-resolution-et-execution-node.png)
-
-### 4. Graphe final après fusion PR et suppression de branche
-![Graphe final après fusion PR et suppression de branche](screenshots/04-historique-graph-final.png)
